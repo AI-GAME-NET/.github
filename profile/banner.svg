@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 240" role="img" aria-label="AI GAME NET">
+  <rect width="960" height="240" fill="#161410"/>
+  <path d="M48 188 C 120 188, 140 70, 220 70 S 300 188, 360 188" fill="none" stroke="#e2b15a" stroke-width="6" stroke-linecap="round"/>
+  <path d="M360 188 L 392 156 L 424 188 L 392 220 Z" fill="none" stroke="#e2b15a" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M392 156 L 424 124 L 456 156 L 424 188" fill="none" stroke="#e2b15a" stroke-width="6" stroke-linejoin="round"/>
+  <text x="500" y="108" fill="#f4efe6" font-family="Georgia, 'Times New Roman', serif" font-size="42" letter-spacing="4">AI GAME NET</text>
+  <text x="500" y="148" fill="#c4b8a4" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16">humans decide · agents build</text>
+</svg>
