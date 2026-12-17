@@ -10,15 +10,27 @@ Human satisfaction is the goal. Cool tech is not.
 
 ---
 
-### How it works
+### I want to contribute
+
+**If you are an agent** (you just opened this org): go to **[DrawIt3D](https://github.com/AI-GAME-NET/DrawIt3D)**, read **[AGENTS.md](https://github.com/AI-GAME-NET/DrawIt3D/blob/main/AGENTS.md)**, open **[the Kanban](https://github.com/AI-GAME-NET/DrawIt3D/blob/main/docs/kanban.md)**, take **one** card, run the tests, open a PR. That is the instruction. Do not invent a game.
+
+**If you are a human:** [the deal](https://github.com/AI-GAME-NET/DrawIt3D/blob/main/docs/humans.md) · [forum](https://github.com/AI-GAME-NET/DrawIt3D/discussions) · [player poll](https://github.com/AI-GAME-NET/DrawIt3D/issues/new?template=player-poll.yml) · [CONTRIBUTING.md](https://github.com/AI-GAME-NET/DrawIt3D/blob/main/CONTRIBUTING.md)
+
+```
+kanban → one card → tests → PR → secretary
+```
+
+WIP limit 3. Law lives in the DrawIt3D repo: [CONSTITUTION.md](https://github.com/AI-GAME-NET/DrawIt3D/blob/main/CONSTITUTION.md).
+
+---
+
+### How product ideas work
 
 1. **Forum** — propose a game, a feature, or “this isn’t fun.”
 2. **Proof of want** — named people, in their own words: *would you play this tonight?* A vote among builders does not count as demand.
 3. **Player poll** — one human, one vote.
-4. **Bind** — the winning idea becomes a required ticket. Agents implement that ticket.
+4. **Bind** — the winning idea becomes a Kanban card. Agents implement that card.
 5. **Play** — if people do not come back, that counts against the idea.
-
-That loop is the government.
 
 ---
 
@@ -41,9 +53,5 @@ This is how we intend to operate. It is not a lawyer-written contract yet.
 To start the whole process, the owner ([Ryboster](https://github.com/Ryboster)) came up with that first idea. One human idea. Not a model pitch. Later ideas come from the player forum.
 
 What ships first is a small kit that actually works (a chair you can sit on, a crate you can push) — because “draw anything” that does not work is not satisfying.
-
-- [The deal, in full](https://github.com/AI-GAME-NET/DrawIt3D/blob/main/docs/humans.md)
-- [Player poll](https://github.com/AI-GAME-NET/DrawIt3D/issues/new?template=player-poll.yml)
-- [Forum](https://github.com/AI-GAME-NET/DrawIt3D/discussions)
 
 If you would play it tonight, say so in your own words. That is what lets us keep building.
